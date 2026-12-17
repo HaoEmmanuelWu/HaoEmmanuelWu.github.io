@@ -143,6 +143,7 @@ Aim to track recent progress in relevant research areas and collect useful resou
 
 # 💬 Talks
 - *2026.07*: "Tracing the Shadows: Automatic Tracking and Analysis of Crypto Money Laundering via Transaction Semantic Analysis." PolyU COMP-HIT(SZ) CST Research Student Conference, Shenzhen, China.
+- *2025.06*: "PriceSleuth: Detecting DeFi Price Manipulation Attacks in Smart Contracts Using LLM and Static Analysis." The 16th International Conference on Internetware 2025, remote.
 
 <!-- # 💻 Internships
 - *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
